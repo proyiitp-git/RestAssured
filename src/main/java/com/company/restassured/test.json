@@ -1,0 +1,21 @@
+{
+  "orderId": "ORD-9482",
+  "customer": {
+    "name": "Aarav Sharma",
+    "email": "aarav.sharma@example.com",
+    "isMember": true
+  },
+  "items": [
+    {
+      "product": "Wireless Mouse",
+      "quantity": 1,
+      "price": 799.00
+    },
+    {
+      "product": "Mechanical Keyboard",
+      "quantity": 1,
+      "price": 2499.50
+    }
+  ],
+  "couponCode": null
+}
